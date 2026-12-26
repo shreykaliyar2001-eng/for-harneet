@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+:root{font-family:'DM Sans',sans-serif;color:#281a25;background:#fffaf7;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+html,body,#root{margin:0;min-height:100%;width:100%}
+body{min-height:100vh;overflow-x:hidden}
+.page{min-height:100vh;position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(135deg,#fffdfb 0%,#fff8f4 52%,#fffdfb 100%)}
+.wash{position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 50% 42%,#ffe8e6 0%,transparent 48%),radial-gradient(ellipse at 10% 90%,#f9e7e9 0%,transparent 35%);opacity:.75}
+.topbar{height:82px;width:min(1180px,calc(100% - 64px));margin:auto;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#b36d78;font-weight:800;font-size:11px;letter-spacing:.18em}
+.brand-flower{font-size:25px;color:#d78a91}
+.top-tag{font-size:9px;letter-spacing:.17em;color:#a99595;border:1px solid #f0dedd;border-radius:30px;padding:9px 13px;background:#ffffff8c}
+main{min-height:calc(100vh - 82px);display:flex;align-items:center;justify-content:center;flex-direction:column;padding:34px 20px 24px}
+.thankyou-card{width:min(720px,100%);text-align:center;position:relative;padding:clamp(32px,6vw,64px) clamp(20px,6vw,68px) 42px;background:#ffffffb8;border:1px solid #fff;box-shadow:0 22px 80px #b56e7620,0 2px 12px #b56e7608;backdrop-filter:blur(12px);border-radius:8px;animation:cardIn 1s cubic-bezier(.2,.75,.2,1) both}
+.tiny-label{display:flex;align-items:center;justify-content:center;gap:12px;font-size:9px;font-weight:700;letter-spacing:.2em;color:#b27c80}
+.tiny-label i{width:22px;height:1px;background:#dfb4b3}
+.flower-art{height:105px;max-width:420px;margin:20px auto -4px;position:relative;display:flex;justify-content:center;align-items:center;gap:clamp(16px,5vw,42px)}
+.flower{position:relative;z-index:1;display:inline-block;font-size:clamp(35px,7vw,58px);filter:drop-shadow(0 5px 3px #8d62621c);animation:sway 4s ease-in-out infinite;line-height:1}
+.f1,.f4{color:#d98c79}.f2,.f3{color:#8db7aa}.f2{animation-delay:-1s}.f3{animation-delay:-2s}.f4{animation-delay:-.5s}
+.stem{position:absolute;width:2px;height:60px;background:#8eaa87;top:48px;left:42%;transform:rotate(28deg);opacity:.7;z-index:0}.s2{left:58%;transform:rotate(-25deg);height:48px}
+h1{font-size:clamp(58px,11vw,105px);line-height:.78;letter-spacing:-.075em;margin:12px 0 24px;font-weight:800;color:#271823}
+.name{font-family:'Playfair Display',serif;font-weight:500;font-style:italic;letter-spacing:-.055em;color:#bd7580;font-size:.82em}
+.name-dot{color:#d88c87}.heart{font-size:.35em;vertical-align:top;color:#d88c91;margin-left:9px;display:inline-block;animation:pulse 1.8s ease-in-out infinite}
+.mobile-break{display:none}
+.intro{font-size:clamp(16px,2.8vw,21px);color:#78686b;margin:0}
+.intro em,.quote em{font-family:'Playfair Display',serif;color:#c47a82}
+.rule{display:flex;align-items:center;gap:12px;justify-content:center;color:#d69b9b;margin:25px auto 20px}.rule:before,.rule:after{content:"";height:1px;width:42px;background:#ecd0ce}
+.quote{font:500 clamp(25px,4.8vw,39px)/1.3 'Playfair Display',serif;margin:0;color:#382630}
+.quote em{font-weight:500}
+.support{font-size:13px;line-height:1.9;color:#958487;margin:16px 0 0}
+.reveal-button{margin-top:27px;border:0;border-radius:3px;padding:14px 23px;background:#78b7ae;color:white;font:700 11px 'DM Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;box-shadow:0 8px 20px #78b7ae35;transition:transform .25s,background .25s,box-shadow .25s}
+.reveal-button span{margin-left:10px;font-size:15px}.reveal-button:hover{transform:translateY(-3px);background:#65a99f;box-shadow:0 12px 24px #78b7ae55}
+.hidden-note{max-width:440px;margin:23px auto 0;padding:19px 22px;background:#fff7f4;border:1px solid #f3dfdc;animation:noteIn .55s ease both}
+.note-heart{color:#d98c91;font-size:17px}.hidden-note p{font:italic 17px/1.6 'Playfair Display',serif;color:#80666c;margin:8px 0}.hidden-note small{font-size:10px;letter-spacing:.1em;color:#b28d91;text-transform:uppercase}
+.footer-note{font-size:10px;letter-spacing:.06em;color:#b39b9b;margin:25px 0 0}.footer-note span{color:#d48b91;margin-left:4px}
+.petals{position:absolute;inset:0;pointer-events:none;z-index:-1;overflow:hidden}.petals span{position:absolute;top:-8%;color:#d78c95;animation:fall linear infinite}
+.burst{position:fixed;inset:0;pointer-events:none;z-index:5}.burst b{position:absolute;left:50%;top:52%;font-size:24px;color:#d78c95;animation:burst 1.7s ease-out forwards;animation-delay:calc(var(--i)*.012s)}
+@keyframes cardIn{from{opacity:0;transform:translateY(26px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes fall{0%{transform:translate3d(0,-5vh,0) rotate(0deg)}100%{transform:translate3d(70px,110vh,0) rotate(420deg)}}
+@keyframes sway{0%,100%{transform:rotate(-7deg) translateY(0)}50%{transform:rotate(7deg) translateY(-7px)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.22)}}
+@keyframes noteIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes burst{0%{transform:translate(-50%,-50%) scale(.5) rotate(0);opacity:0}15%{opacity:1}100%{transform:translate(calc(-50% + (var(--i) - 12)*22px),calc(-50% + (var(--i) - 12)*-19px)) scale(.8) rotate(260deg);opacity:0}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
+@media(max-width:600px){.topbar{width:calc(100% - 36px);height:68px}.top-tag{font-size:8px;padding:8px 10px}.brand{font-size:9px}main{min-height:calc(100vh - 68px);padding:20px 14px}.thankyou-card{padding:35px 19px 32px;border-radius:5px}.flower-art{height:86px;margin-top:16px}.flower{font-size:39px}h1{font-size:clamp(58px,17vw,82px);margin-bottom:19px}.mobile-break{display:block}.support{font-size:12px}.desktop-break{display:none}.tiny-label{font-size:8px;letter-spacing:.14em;gap:8px}.tiny-label i{width:13px}.footer-note{font-size:9px;text-align:center}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
